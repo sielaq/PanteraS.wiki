@@ -5,7 +5,7 @@ Welcome to the PanteraS (paas-in-a-box) wiki!
 * Q: Do I need dnsmasq? I prefer consul directly.  
 * A: No problem, just configure it:  
 ```
-export DNSMASQ_START=false
+export START_DNSMASQ=false
 export CONSUL_PARAMS="-config-dir=/etc/consul.d/"
 ./generate_yml.sh
 ```
